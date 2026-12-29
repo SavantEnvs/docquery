@@ -1,0 +1,10 @@
+project: savantenvs/docquery
+target: fuzz-boxes
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-boxes/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-boxes
+    libfuzzer: true
+    max_length: 4096
+    timeout: 30

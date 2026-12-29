@@ -1,0 +1,10 @@
+project: savantenvs/docquery
+target: fuzz-image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-image/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-image
+    libfuzzer: true
+    max_length: 65536
+    timeout: 30
